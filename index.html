@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+<style>
+* {
+box-sizing: border-box;
+}
+
+body{
+background: linear-gradient(to top, #0068a2, #5c5c96);
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.principal{
+opacity: 0.8;
+width: 100%;
+max-width: 400px;
+padding: 10px;
+text-align: center;
+background-color: #d8e0e8;
+border-radius: 20px;
+opacity: 0.8;
+}
+
+img {
+width: 150px;
+height: 150px;
+margin: 30px auto;
+display: block;
+}
+
+h2{
+font-size: 25px;
+color:rgb(62, 124, 194);
+margin: 20px;
+}
+p {
+color: #6376a0;
+margin-bottom: 30px; 
+}
+label {
+display: block;
+text-align: left;
+font-size: 18px;
+color: #6376a0;
+margin-bottom: 5px;
+margin-left: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+width: 100%;
+padding: 15px;
+margin-bottom: 20px;
+border-radius: 25px;
+border: solid;
+background-color: #f0f1f2;
+font-size: 1em;
+color: #1581b7;
+}
+
+input[type="button"] {
+width: 100%;
+padding: 15px;
+background-color: #0068a2;
+color: white;
+border: none;
+border-radius: 25px;
+font-size: 1em;
+cursor: pointer;
+margin-top: 10px;
+}
+
+input[type="button"]:hover {
+ 
+background: #21e562;;
+cursor: pointer;
+box-sizing: border-box;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <div class="principal">
+        <img src="logo.png" alt="imagem">
+
+        <h2>Tela de Login</h2>
+
+        <p>Faça seu login aqui...</p>
+
+        <form>
+            <label>Usuário:</label>
+            <input type="text" id="login" name="login">
+            <label>Senha:</label>
+            <input type="password" id="senha" name="senha">
+            <input type="button" value=" LOGAR " id="senha">
+        </form><br>
+<a href="cadastroUsuario.html">Clique aqui para se cadastrar...</a>
+
+    </div>
+    
+
+</body>
+
+</html>
